@@ -1,0 +1,184 @@
+﻿
+> the-real-world-portal@0.0.0 build
+> next build
+
+node.exe : [baseline-
+browser-mapping] The 
+data in this module 
+is over two months 
+old.  To ensure 
+accurate Baseline 
+data, please update: 
+`npm i baseline-brows
+er-mapping@latest -D`
+At line:1 char:1
++ & "C:\Program Files
+\nodejs/node.exe" 
+"C:\Users\Syed Basit 
+Ali\AppData ...
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: ([baseli   
+ ne-brows...ping@    
+latest -D`:Strin    
+g) [], RemoteExc    
+eption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+ ΓÜá Warning: 
+Next.js inferred 
+your workspace root, 
+but it may not be 
+correct.
+ We detected 
+multiple lockfiles 
+and selected the 
+directory of 
+C:\Users\Syed Basit A
+li\package-lock.json 
+as the root 
+directory.
+ To silence this 
+warning, set 
+`turbopack.root` in 
+your Next.js config, 
+or consider removing 
+one of the lockfiles 
+if it's not needed.
+   See https://nextjs
+.org/docs/app/api-ref
+erence/config/next-co
+nfig-js/turbopack#roo
+t-directory for more 
+information.
+ Detected additional 
+lockfiles: 
+   * C:\Users\Syed 
+Basit Ali\OneDrive\De
+sktop\the-real-world-
+portal\package-lock.j
+son
+
+   Γû▓ Next.js 16.0.5 (Turbopack)
+   - Environments: .env.local
+
+   Creating an optimized production build ...
+[baseline-browser-map
+ping] The data in 
+this module is over 
+two months old.  To 
+ensure accurate 
+Baseline data, 
+please update: `npm 
+i baseline-browser-ma
+pping@latest -D`
+
+> Build error 
+occurred
+Error: Turbopack 
+build failed with 1 
+errors:
+./OneDrive/Desktop/th
+e-real-world-portal/s
+rc/app/globals.css
+Error evaluating 
+Node.js code
+Error: It looks like 
+you're trying to use 
+`tailwindcss` 
+directly as a 
+PostCSS plugin. The 
+PostCSS plugin has 
+moved to a separate 
+package, so to 
+continue using 
+Tailwind CSS with 
+PostCSS you'll need 
+to install `@tailwind
+css/postcss` and 
+update your PostCSS 
+configuration.
+    [at at 
+(C:\Users\Syed Basit 
+Ali\OneDrive\Desktop\
+the-real-world-portal
+\node_modules\tailwin
+dcss\dist\lib.js:38:1
+629)]
+    at turbopack:///[
+turbopack-node]/trans
+forms/postcss.ts:56:1
+4 [C:\Users\Syed 
+Basit Ali\OneDrive\De
+sktop\the-real-world-
+portal\.next\build\ch
+unks\[root-of-the-ser
+ver]__0bfffe19._.js:1
+40:20]
+    [at <anonymous>]
+    at Module.init (t
+urbopack:///[turbopac
+k-node]/transforms/po
+stcss.ts:43:33) 
+[C:\Users\Syed Basit 
+Ali\OneDrive\Desktop\
+the-real-world-portal
+\.next\build\chunks\[
+root-of-the-server]__
+0bfffe19._.js:130:35]
+    at run (turbopack
+:///[turbopack-node]/
+ipc/evaluate.ts:77:20
+) [C:\Users\Syed 
+Basit Ali\OneDrive\De
+sktop\the-real-world-
+portal\.next\build\ch
+unks\[root-of-the-ser
+ver]__76d66a3a._.js:4
+29:26]
+    [at process.proce
+ssTicksAndRejections 
+(node:internal/proces
+s/task_queues:105:5)]
+
+Import trace:
+  Client Component 
+Browser:
+    ./OneDrive/Deskto
+p/the-real-world-port
+al/src/app/globals.cs
+s [Client Component 
+Browser]
+    ./OneDrive/Deskto
+p/the-real-world-port
+al/src/app/layout.tsx
+ [Server Component]
+
+
+    at Module.init (t
+urbopack:///[turbopac
+k-node]/transforms/po
+stcss.ts:43:33) 
+[C:\Users\Syed Basit 
+Ali\OneDrive\Desktop\
+the-real-world-portal
+\.next\build\chunks\[
+root-of-the-server]__
+0bfffe19._.js:130:35]
+)
+    at run (turbopack
+:///[turbopack-node]/
+ipc/evaluate.ts:77:20
+) [C:\Users\Syed 
+Basit Ali\OneDrive\De
+sktop\the-real-world-
+portal\.next\build\ch
+unks\[root-of-the-ser
+ver]__76d66a3a._.js:4
+29:26])
